@@ -18,3 +18,4 @@ def mask_account_card(data: str) -> str:
 
 def get_date(date_str: str) -> str:
     return datetime.fromisoformat(date_str).strftime("%d.%m.%Y")
+# final version ready
