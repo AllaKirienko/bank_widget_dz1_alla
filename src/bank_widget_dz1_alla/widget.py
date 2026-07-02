@@ -1,4 +1,4 @@
-from src.masks.masks import get_mask_card_number, get_mask_account
+from src.bank_widget_dz1_alla.masks.masks import get_mask_card_number, get_mask_account
 from datetime import datetime
 
 
